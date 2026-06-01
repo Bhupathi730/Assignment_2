@@ -1,0 +1,665 @@
+/* ============================================
+   TOP UTILITY BAR - DESKTOP ONLY
+   ============================================ */
+.top-utility-bar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 12px;
+}
+
+.utility-menu {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.utility-link {
+  color: #666;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 12px;
+}
+
+.utility-link:hover {
+  color: #4CAF50;
+  text-decoration: underline;
+}
+
+.utility-separator {
+  color: #ddd;
+  margin: 0 5px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.social-link {
+  color: #666;
+  font-size: 12px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.social-link:hover {
+  color: #4CAF50;
+  transform: scale(1.15);
+}
+
+/* ============================================
+   MAIN NAVBAR HEADER
+   ============================================ */
+.navbar-main {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  z-index: 998;
+  position: sticky;
+  top: 0;
+}
+
+/* Logo Styling */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 36px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.logo-nursery {
+  color: #4CAF50;
+  margin-right: 2px;
+}
+
+.logo-live {
+  color: #000;
+}
+
+/* Mobile Logo Adjustment */
+@media (max-width: 991px) {
+  .logo {
+    font-size: 28px;
+  }
+}
+
+/* ============================================
+   SEARCH BAR STYLING
+   ============================================ */
+.search-form {
+  width: 100%;
+}
+
+.search-input {
+  border: 1px solid #e0e0e0;
+  border-radius: 25px;
+  padding: 12px 18px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background-color: #f9f9f9;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #ff7b7b;
+  box-shadow: 0 0 0 3px rgba(255, 123, 123, 0.1);
+  background-color: #fff;
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+.search-input:hover {
+  background-color: #fff;
+  border-color: #ddd;
+}
+
+.btn-search {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #ff7b7b;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 5px 10px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-search:hover {
+  color: #ff5252;
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* ============================================
+   LOCATION BUTTON
+   ============================================ */
+.btn-location {
+  background-color: #ffffff;
+  border: 1.5px solid #ddd;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn-location:hover {
+  border-color: #4CAF50;
+  color: #4CAF50;
+  background-color: #f9fff8;
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.15);
+}
+
+.btn-location:active {
+  transform: scale(0.98);
+}
+
+.location-icon {
+  font-size: 16px;
+}
+
+.location-text {
+  font-weight: 500;
+}
+
+/* ============================================
+   SHOPPING CART BUTTON
+   ============================================ */
+.btn-cart {
+  background: none;
+  border: none;
+  position: relative;
+  cursor: pointer;
+  color: #333;
+  font-size: 20px;
+  transition: all 0.3s ease;
+  padding: 8px;
+}
+
+.btn-cart:hover {
+  color: #4CAF50;
+  transform: scale(1.1);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: #ff7b7b;
+  color: #fff;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  animation: badgePulse 2s infinite;
+}
+
+@keyframes badgePulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 123, 123, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(255, 123, 123, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 123, 123, 0);
+  }
+}
+
+/* ============================================
+   HAMBURGER MENU BUTTON
+   ============================================ */
+.hamburger-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+  padding: 8px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hamburger-btn:hover {
+  color: #4CAF50;
+}
+
+.hamburger-btn:active {
+  transform: scale(0.95);
+}
+
+/* ============================================
+   SECONDARY NAVIGATION BAR
+   ============================================ */
+.navbar-secondary {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  z-index: 997;
+}
+
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 12px 0;
+}
+
+.menu-items::-webkit-scrollbar {
+  display: none;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  color: #333;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  position: relative;
+}
+
+.menu-item:hover {
+  color: #4CAF50;
+}
+
+.menu-item.active {
+  color: #4CAF50;
+  border-bottom-color: #4CAF50;
+}
+
+.menu-item.active .menu-chevron {
+  transform: rotate(180deg);
+}
+
+.menu-text {
+  transition: all 0.3s ease;
+}
+
+.menu-chevron {
+  font-size: 12px;
+  transition: all 0.3s ease;
+  color: inherit;
+}
+
+/* Menu Item Underline Animation */
+.menu-item::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background-color: #4CAF50;
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+
+.menu-item:hover::after {
+  width: calc(100% - 32px);
+}
+
+.menu-item.active::after {
+  width: 0;
+}
+
+/* ============================================
+   MOBILE SIDEBAR MENU
+   ============================================ */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 280px;
+  height: 100vh;
+  background-color: #ffffff;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.15);
+  z-index: 1001;
+  overflow-y: auto;
+  transform: translateX(-100%);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 20px 0;
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+/* Sidebar Close Button */
+.sidebar-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.sidebar-close:hover {
+  color: #4CAF50;
+  background-color: #f5f5f5;
+}
+
+/* Sidebar Menu */
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.sidebar-link {
+  color: #333;
+  text-decoration: none;
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+  display: block;
+}
+
+.sidebar-link:hover {
+  color: #4CAF50;
+  background-color: #f9fff8;
+  border-left-color: #4CAF50;
+}
+
+.sidebar-link.active {
+  color: #4CAF50;
+  background-color: #f9fff8;
+  border-left-color: #4CAF50;
+}
+
+/* Sidebar Overlay */
+.sidebar-overlay {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Large Screens (1200px+) */
+@media (min-width: 1200px) {
+  .navbar-main {
+    padding: 15px 0;
+  }
+
+  .menu-items {
+    gap: 2px;
+  }
+
+  .menu-item {
+    padding: 12px 18px;
+  }
+}
+
+/* Tablets (768px - 991px) */
+@media (max-width: 991px) and (min-width: 768px) {
+  .logo {
+    font-size: 28px;
+  }
+
+  .search-input {
+    font-size: 13px;
+    padding: 10px 15px;
+  }
+
+  .btn-location {
+    padding: 8px 15px;
+    font-size: 13px;
+  }
+
+  .location-text {
+    display: none;
+  }
+
+  .btn-location {
+    width: auto;
+    justify-content: center;
+  }
+}
+
+/* Mobile Devices (< 768px) */
+@media (max-width: 767px) {
+  .navbar-main {
+    padding: 12px 0;
+  }
+
+  .search-input {
+    font-size: 13px;
+    padding: 10px 15px;
+  }
+
+  .btn-search {
+    right: 12px;
+  }
+
+  .hamburger-btn {
+    font-size: 22px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .btn-location {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+
+  .search-form {
+    margin-bottom: 10px;
+  }
+
+  .sidebar {
+    width: 280px;
+  }
+
+  .cart-badge {
+    width: 20px;
+    height: 20px;
+    font-size: 11px;
+  }
+}
+
+/* Extra Small Devices (< 480px) */
+@media (max-width: 479px) {
+  .logo {
+    font-size: 22px;
+  }
+
+  .logo-nursery,
+  .logo-live {
+    font-size: 22px;
+  }
+
+  .search-input {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .btn-search {
+    right: 10px;
+  }
+
+  .search-input::placeholder {
+    font-size: 11px;
+  }
+
+  .btn-location {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .sidebar {
+    width: 250px;
+  }
+
+  .sidebar-link {
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+
+  .hamburger-btn {
+    font-size: 20px;
+  }
+}
+
+/* ============================================
+   ANIMATIONS & TRANSITIONS
+   ============================================ */
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus Visible for Accessibility */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #4CAF50;
+  outline-offset: 2px;
+}
+
+/* Loading Animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.navbar-main {
+  animation: slideDown 0.3s ease;
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+/* High contrast mode support */
+@media (prefers-contrast: more) {
+  .menu-item:hover {
+    text-decoration: underline;
+  }
+
+  .btn-location {
+    border-width: 2px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .sidebar {
+    transition: none;
+  }
+
+  .sidebar-overlay {
+    animation: none;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .navbar-main,
+  .navbar-secondary,
+  .top-utility-bar {
+    background-color: #1a1a1a;
+    border-color: #333;
+  }
+
+  .logo,
+  .menu-item,
+  .utility-link,
+  .sidebar-link {
+    color: #e0e0e0;
+  }
+
+  .search-input {
+    background-color: #2a2a2a;
+    border-color: #444;
+    color: #e0e0e0;
+  }
+
+  .sidebar {
+    background-color: #1a1a1a;
+  }
+
+  .btn-location {
+    background-color: #2a2a2a;
+    border-color: #444;
+    color: #e0e0e0;
+  }
+}
